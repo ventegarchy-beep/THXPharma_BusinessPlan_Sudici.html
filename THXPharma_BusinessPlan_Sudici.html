@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THX Pharma — Business Plan Sudici · Scénario de succès · Fév. 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+
+:root{--bg:#040a08;--surface:#080f0c;--surface2:#0d1a14;--border:#122018;--accent:#4ade80;--green:#34d399;--blue:#60a5fa;--warn:#fbbf24;--danger:#f87171;--orange:#fb923c;--purple:#c084fc;--teal:#2dd4bf;--text:#b0cfc0;--heading:#e0f8ec;--muted:#1a3028}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:'Exo 2',sans-serif;font-size:14.5px;line-height:1.7;padding:28px 18px 60px}
+.wrap{max-width:900px;margin:0 auto}
+.hero{background:linear-gradient(135deg,#04100a,#061510);border:1px solid var(--border);border-top:3px solid var(--accent);border-radius:14px;padding:26px 28px 22px;margin-bottom:24px;position:relative;overflow:hidden}
+.hero::before{content:'🧬';position:absolute;right:28px;top:50%;transform:translateY(-50%);font-size:80px;opacity:.06;pointer-events:none}
+.badge{display:inline-flex;align-items:center;background:rgba(74,222,128,.1);border:1px solid rgba(74,222,128,.28);border-radius:20px;padding:4px 14px;font-size:11px;font-weight:700;color:var(--accent);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:14px}
+.hero h1{font-size:22px;font-weight:900;color:var(--heading);line-height:1.25;margin-bottom:10px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--muted)}
+.alert{border-radius:12px;padding:16px 20px;margin-bottom:14px}
+.ag{background:rgba(52,211,153,.07);border:1px solid rgba(52,211,153,.28)}
+.ag .at{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--green);margin-bottom:8px}
+.ag p{color:#a7f3d0;font-size:13.5px;margin-bottom:5px}
+.aw{background:rgba(251,191,36,.07);border:1px solid rgba(251,191,36,.28)}
+.aw .at{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--warn);margin-bottom:8px}
+.aw p{color:#fde68a;font-size:13.5px;margin-bottom:5px}
+.ap{background:rgba(192,132,252,.07);border:1px solid rgba(192,132,252,.28)}
+.ap .at{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--purple);margin-bottom:8px}
+.ap p{color:#e9d5ff;font-size:13.5px;margin-bottom:5px}
+.alert p:last-child{margin-bottom:0}
+strong{color:var(--heading);font-weight:700}
+.slbl{font-size:11px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--accent);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.slbl::after{content:'';flex:1;height:1px;background:var(--border)}
+.kg{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:10px;margin-bottom:28px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:14px 16px}
+.kl{font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:5px}
+.kv{font-family:'JetBrains Mono',monospace;font-size:17px;font-weight:600;color:var(--heading);margin-bottom:3px}
+.kd{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:700}
+.kd.up{color:var(--green)}.kd.warn{color:var(--warn)}.kd.bl{color:var(--blue)}.kd.red{color:var(--danger)}.kd.p{color:var(--purple)}.kd.t{color:var(--teal)}
+.ks{font-size:10.5px;color:var(--muted);margin-top:2px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px 22px;margin-bottom:12px}
+.card h3{font-size:14.5px;font-weight:700;color:var(--heading);margin-bottom:11px;display:flex;align-items:center;gap:9px}
+.ic{width:26px;height:26px;border-radius:6px;background:rgba(74,222,128,.12);display:flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0}
+.card p{color:#618070;margin-bottom:9px;font-size:14px}
+.card p:last-child{margin-bottom:0}
+.hl{color:var(--green);font-weight:600}.hlb{color:var(--blue);font-weight:600}.hlw{color:var(--warn);font-weight:600}.hlr{color:var(--danger);font-weight:600}.hlp{color:var(--purple);font-weight:600}.hlo{color:var(--orange);font-weight:600}.hlt{color:var(--teal);font-weight:600}
+.dt{width:100%;border-collapse:collapse;font-size:13px;margin:10px 0}
+.dt th{text-align:left;padding:8px 10px;background:var(--surface2);color:var(--muted);font-size:10.5px;text-transform:uppercase;letter-spacing:1px;font-weight:600}
+.dt td{padding:8px 10px;border-bottom:1px solid var(--border);color:#618070}
+.dt tr:last-child td{border-bottom:none}
+.dt td:first-child{color:var(--heading);font-weight:600}
+.dt td.g{color:var(--green);font-family:'JetBrains Mono',monospace;font-weight:700}
+.dt td.b{color:var(--blue);font-family:'JetBrains Mono',monospace;font-weight:700}
+.dt td.w{color:var(--warn);font-family:'JetBrains Mono',monospace;font-weight:700}
+.dt td.r{color:var(--danger);font-family:'JetBrains Mono',monospace;font-weight:700}
+.dt td.p{color:var(--purple);font-family:'JetBrains Mono',monospace;font-weight:700}
+.dt td.t{color:var(--teal);font-family:'JetBrains Mono',monospace;font-weight:700}
+.ul{list-style:none;padding:0}
+.ul li{padding:4px 0 4px 20px;position:relative;color:#618070;font-size:14px}
+.ul li::before{content:'→';position:absolute;left:0;color:var(--green);font-weight:700}
+.ul li.risk::before{content:'⚠';color:var(--danger);font-size:11px;top:6px}
+.ul li.neu::before{content:'◆';color:var(--teal);font-size:9px;top:7px}
+.tl{position:relative;padding-left:20px}
+.tl::before{content:'';position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:var(--border)}
+.tli{position:relative;padding-bottom:16px}
+.tli:last-child{padding-bottom:0}
+.tld{position:absolute;left:-18px;top:5px;width:10px;height:10px;border-radius:50%;border:2px solid var(--accent);background:var(--bg)}
+.tld.g{border-color:var(--green)}.tld.w{border-color:var(--warn)}.tld.p{border-color:var(--purple)}.tld.t{border-color:var(--teal)}
+.tldate{font-size:11px;font-family:'JetBrains Mono',monospace;color:var(--accent);font-weight:600;margin-bottom:2px}
+.tllbl{font-size:13.5px;color:var(--heading);font-weight:600}
+.tldesc{font-size:12.5px;color:var(--muted);margin-top:2px}
+.frow{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid var(--border)}
+.frow:last-child{border-bottom:none}
+.flvl{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);width:80px}
+.fprice{font-family:'JetBrains Mono',monospace;font-size:15px;font-weight:600;color:var(--heading);width:72px}
+.fbar{flex:1;height:4px;background:var(--surface2);border-radius:2px;overflow:hidden}
+.fbar-fill{height:100%;border-radius:2px}
+.ftag{width:120px;text-align:right}
+.tag{display:inline-block;padding:2px 9px;border-radius:20px;font-size:11px;font-weight:700}
+.tg{background:rgba(52,211,153,.12);color:var(--green)}
+.tb{background:rgba(96,165,250,.12);color:var(--blue)}
+.tw{background:rgba(251,191,36,.12);color:var(--warn)}
+.tr{background:rgba(248,113,113,.12);color:var(--danger)}
+.tp{background:rgba(192,132,252,.12);color:var(--purple)}
+.tt{background:rgba(45,212,191,.12);color:var(--teal)}
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
+@media(max-width:600px){.pg{grid-template-columns:1fr}}
+.pc{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px}
+.pc .hz{font-size:10.5px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px}
+.pc h4{font-size:13px;color:var(--heading);margin-bottom:6px}
+.pc ul{list-style:none;padding:0}
+.pc ul li{font-size:12.5px;color:var(--muted);padding:3px 0 3px 12px;position:relative}
+.pc ul li::before{content:'·';position:absolute;left:0;font-weight:900;font-size:16px;top:-1px}
+.deal-box{background:linear-gradient(135deg,rgba(74,222,128,.06),rgba(45,212,191,.04));border:1px solid rgba(74,222,128,.25);border-radius:12px;padding:20px 22px;margin:14px 0}
+.deal-title{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.deal-row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--border)}
+.deal-row:last-child{border-bottom:none}
+.deal-lbl{font-size:13px;color:#618070}
+.deal-val{font-family:'JetBrains Mono',monospace;font-size:14px;font-weight:700;color:var(--green)}
+.verdict{background:linear-gradient(135deg,rgba(74,222,128,.05),rgba(45,212,191,.03));border:1px solid rgba(74,222,128,.2);border-radius:12px;padding:22px}
+.verdict .vt{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.verdict p{color:#618070;margin-bottom:9px;font-size:14px}
+.verdict p:last-child{margin-bottom:0}
+.conclu{font-size:14.5px;font-weight:600;color:var(--heading);border-top:1px solid var(--border);padding-top:13px;margin-top:13px}
+.gap{height:26px}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="hero">
+  <div class="badge">📐 Business Model · THX Pharma ALTHX · Note Sudici · Boursorama fév. 2026</div>
+  <h1>THX Pharma — Modélisation du scénario de succès<br><span style="color:var(--accent);font-size:18px">Note d'analyse personnelle indépendante — Sudici (actionnaire)</span></h1>
+  <div class="hero-meta">
+    <span>📅 Publiée fin février 2026 sur Boursorama</span>
+    <span>⚠️ Document indépendant — non commandité par THX Pharma</span>
+    <span>📌 Scénario conditionnel au succès — probabilité à appliquer soi-même</span>
+    <span>❌ Pas un conseil d'investissement</span>
+  </div>
+</div>
+
+<div class="alert aw">
+  <div class="at">⚠️ À lire avant tout</div>
+  <p>Ce document n'est <strong>pas un conseil d'achat ou de vente</strong>. Il ne cherche pas à prédire l'évolution du cours de bourse mais à détailler un modèle construit sur la base des communiqués officiels de THX Pharma et du webinaire du 17 février 2026. L'auteur est actionnaire à la date de publication. <strong>THX Pharma n'est pas à l'origine de ce travail et n'en répond pas du contenu.</strong></p>
+  <p>Ce document est complémentaire à l'analyse technique et fondamentale séparée du titre ALTHX. Il répond à une seule question : <strong>si les produits arrivent sur le marché et atteignent une adoption cohérente, qu'est-ce que cela implique en termes de flux ?</strong></p>
+</div>
+
+<!-- PHILOSOPHIE -->
+<div class="gap"></div>
+<div class="slbl">1. Philosophie — Pourquoi ne pas probabiliser ?</div>
+<div class="card">
+  <h3><span class="ic">🧠</span> Scénario conditionnel vs. valeur moyenne probabilisée</h3>
+  <p>L'approche classique des analystes consiste à affecter une probabilité de succès (PoS) à chaque livrable, puis à calculer une "valeur espérée". Cette approche dérange l'auteur : <strong>dans la vraie vie, un livrable est ON ou OFF — pas un peu ON ou un peu OFF.</strong> Un programme à 30% de PoS sur Excel reste un pari binaire en réalité.</p>
+  <p>La méthode retenue : exposer la <strong>valeur conditionnelle au succès</strong>, entièrement transparente et paramétrable. Chacun applique ensuite sa propre probabilité en fonction de sa lecture du risque clinique, réglementaire et d'exécution. <strong>Le modèle est déterministe. Les hypothèses sont discutables. Le calcul est exact.</strong></p>
+  <div style="background:rgba(251,191,36,.07);border:1px solid rgba(251,191,36,.25);border-radius:8px;padding:12px 16px;margin-top:10px">
+    <p style="color:#fde68a;margin:0;font-size:13.5px">Les <strong style="color:#fefce8">3 paramètres d'ordre #1</strong> du scénario selon l'auteur : (1) les peak sales partenaires — (2) le taux de redevances réellement obtenu — (3) l'existence d'un plateau durable. La vitesse de montée en charge est secondaire : elle influe sur la trajectoire court terme, pas sur la valeur à maturité.</p>
+  </div>
+</div>
+
+<!-- HYPOTHÈSES PEAK SALES -->
+<div class="gap"></div>
+<div class="slbl">2. Hypothèses — Peak Sales partenaires (~440 M€ total)</div>
+<div class="card">
+  <h3><span class="ic">🔢</span> Formule : Population × Prix × Pénétration × Exécution</h3>
+  <p>La pénétration (50-60%) est prudente pour des maladies rares où les patients sont identifiés et suivis dans des centres experts. Le coefficient d'exécution intègre les délais d'accès marché, l'hétérogénéité géographique, les décotes net price et les frictions opérationnelles.</p>
+  <table class="dt">
+    <tr><th>Programme / Partenaire</th><th>Pop.</th><th>Prix</th><th>Péné.</th><th>Exec.</th><th>Peak Sales</th><th>Launch</th></tr>
+    <tr><td>TX01 — Exeltis (Europe + Med)</td><td style="color:#6872a8">750 pts</td><td class="b">150 k€</td><td class="g">60%</td><td class="w">80%</td><td class="g">54 M€</td><td class="t">2027</td></tr>
+    <tr><td>TX01 — Biocodex (US/Canada)</td><td style="color:#6872a8">950 pts</td><td class="b">250 k€</td><td class="g">60%</td><td class="g">100%</td><td class="g">143 M€</td><td class="t">2028</td></tr>
+    <tr><td>Batten-1 — Biocodex (USA)</td><td style="color:#6872a8">750 pts</td><td class="b">400 k€</td><td class="g">50%</td><td class="g">100%</td><td class="g">150 M€</td><td class="t">2030</td></tr>
+    <tr><td>Batten-1 — Biocodex (RoW)</td><td style="color:#6872a8">830 pts</td><td class="b">250 k€</td><td class="g">50%</td><td class="w">90%</td><td class="g">93 M€</td><td class="t">2031</td></tr>
+    <tr style="background:rgba(52,211,153,.05)"><td><strong>TOTAL PEAK SALES PARTENAIRES</strong></td><td colspan="4"></td><td class="g" style="font-size:15px;font-weight:800">~440 M€</td><td></td></tr>
+  </table>
+  <p style="margin-top:10px">La montée en charge est modélisée par une <strong>fonction logistique (sigmoïde)</strong> : f(t) = 1/(1+e^−k(t−t50)), avec t50 = année à laquelle 50% du pic est atteint. Pour Batten-1, t50 plus court (patients EAP identifiés). Pour TX01, montée plus progressive (2ème-3ème ligne).</p>
+</div>
+
+<!-- MILESTONES -->
+<div class="gap"></div>
+<div class="slbl">3. Milestones — Structure et ventilation</div>
+<div class="card">
+  <h3><span class="ic">🎯</span> 173 M€ total · 30% développement · 70% commercial</h3>
+  <p>Les milestones sont distincts des redevances : ils sont <strong>conditionnels, non récurrents</strong>, et doivent être vus comme des bonus liés à la progression du programme — pas comme le moteur de la valorisation.</p>
+  <table class="dt">
+    <tr><th>Partenaire</th><th>Upfront</th><th>Milestones totaux</th><th>Part TX01</th><th>Part Batten-1</th><th>% Développement</th><th>% Commercial</th></tr>
+    <tr><td>Exeltis</td><td class="g">2 M€</td><td class="b">10 M€</td><td class="t">100%</td><td style="color:#374151">0%</td><td class="w">30%</td><td class="w">70%</td></tr>
+    <tr><td>Biocodex</td><td class="g">12 M€</td><td class="b">161 M€</td><td class="t">36%</td><td class="t">64%</td><td class="w">30%</td><td class="w">70%</td></tr>
+    <tr style="background:rgba(129,140,248,.05)"><td><strong>TOTAL</strong></td><td class="g">14 M€</td><td class="b">171 M€</td><td colspan="4"></td></tr>
+  </table>
+  <p style="margin-top:10px">Les milestones commerciaux (70%) sont conditionnés à l'atteinte de niveaux de ventes — ils reflètent la logique classique d'un deal pharma. Pour Biocodex, ~36% des milestones commerciaux sont sur TX01, ~64% sur Batten-1.</p>
+
+  <h3 style="margin-top:18px"><span class="ic">📅</span> Calendrier de déclenchement des milestones (M€)</h3>
+  <div style="overflow-x:auto">
+  <table class="dt">
+    <tr><th>Livrable</th><th>Année</th><th>Part MS</th><th>2026</th><th>2027</th><th>2028</th><th>2029</th><th>2030</th><th>2031</th><th>2032+</th></tr>
+    <tr><td>Dépôt AMM TX01 Exeltis</td><td class="t">2026</td><td>30%</td><td class="g">0,9</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Dépôt AMM TX01 Biocodex</td><td class="t">2026</td><td>30%</td><td class="g">5,2</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>AMM TX01 Exeltis</td><td class="t">2027</td><td>70%</td><td></td><td class="g">2,1</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>AMM TX01 Biocodex</td><td class="t">2027</td><td>70%</td><td></td><td class="g">12,2</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>1ères ventes TX01 Exeltis</td><td class="t">2027</td><td>10%</td><td></td><td class="g">0,7</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>1ères ventes TX01 Biocodex</td><td class="t">2028</td><td>10%</td><td></td><td></td><td class="g">4,1</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Lancement P3 + EAP Batten-1</td><td class="t">2026</td><td>5%+5%</td><td class="g">3,0</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Fin P3 + Fin EAP Batten-1</td><td class="t">2028</td><td>5%+5%</td><td></td><td></td><td class="g">3,0</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Dépôt AMM Batten-1 US+RoW</td><td class="t">2029-2030</td><td>15%</td><td></td><td></td><td></td><td class="g">4,6</td><td class="g">4,6</td><td></td><td></td></tr>
+    <tr><td>AMM Batten-1 US + RoW</td><td class="t">2030-2031</td><td>25%</td><td></td><td></td><td></td><td></td><td class="g">7,7</td><td class="g">7,7</td><td></td></tr>
+    <tr><td>Seuils Peak Sales (tous)</td><td class="t">2030-2033</td><td>20-50%</td><td></td><td></td><td></td><td></td><td class="g">~11</td><td class="g">~18</td><td class="g">~72</td></tr>
+    <tr style="background:rgba(129,140,248,.05)"><td><strong>TOTAL MILESTONES THX</strong></td><td></td><td></td><td class="p">9,2</td><td class="p">19,0</td><td class="p">3,1</td><td class="p">4,6</td><td class="p">18,8</td><td class="p">27,6</td><td class="p">70,6</td></tr>
+  </table>
+  </div>
+</div>
+
+<!-- REDEVANCES -->
+<div class="gap"></div>
+<div class="slbl">4. Redevances — Le moteur structurel · Plateau ~80 M€/an</div>
+<div class="card">
+  <h3><span class="ic">💰</span> Taux progressifs 13% → 18% · Fonction affine par morceaux</h3>
+  <p>Le taux de redevance est progressif entre la première vente et le peak sales, puis stable au-dessus. Interprétation du webinaire du 17 février 2026 : "taux progressif à deux chiffres". Fourchette retenue : <strong>13% (minimum) à 18% (maximum au-dessus du peak sales)</strong>.</p>
+  <table class="dt">
+    <tr><th>Flux de redevances</th><th>2026</th><th>2027</th><th>2028</th><th>2029</th><th>2030</th><th>2031</th><th>2032</th><th>2033+</th></tr>
+    <tr><td>TX01 Exeltis</td><td>0</td><td class="t">0,4</td><td class="t">1,1</td><td class="t">3,0</td><td class="t">6,0</td><td class="t">8,5</td><td class="t">9,7</td><td class="g">9,7</td></tr>
+    <tr><td>TX01 Biocodex</td><td>0</td><td>0</td><td class="t">0,9</td><td class="t">2,9</td><td class="t">7,9</td><td class="t">15,9</td><td class="t">22,5</td><td class="g">25,7</td></tr>
+    <tr><td>Batten-1 Biocodex USA</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="t">3,4</td><td class="t">9,3</td><td class="t">18,9</td><td class="g">27,0</td></tr>
+    <tr><td>Batten-1 Biocodex RoW</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="t">2,1</td><td class="t">5,8</td><td class="g">16,7</td></tr>
+    <tr style="background:rgba(52,211,153,.05)"><td><strong>TOTAL REDEVANCES THX</strong></td><td>0</td><td class="g">0,4</td><td class="g">2,0</td><td class="g">5,9</td><td class="g">17,3</td><td class="g">35,9</td><td class="g">57,0</td><td class="g" style="font-size:14px;font-weight:800">79,2 M€ ♾️</td></tr>
+  </table>
+  <div style="background:rgba(45,212,191,.07);border:1px solid rgba(45,212,191,.25);border-radius:8px;padding:14px 16px;margin-top:14px">
+    <div style="font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--teal);margin-bottom:8px">🎯 Le plateau à 79,2 M€/an est le cœur de la thèse</div>
+    <p style="color:#99f6e4;margin:0;font-size:13.5px">On ne modélise pas une année exceptionnelle. Ce flux est <strong style="color:#ccfbf1">récurrent, orphelin, asset-light, à forte marge, sans capex lourd</strong>. Aucune croissance artificielle post-saturation : une fois la population adressable traitée, le flux se stabilise. <strong style="color:#ccfbf1">C'est une rente, pas une promesse de croissance infinie.</strong></p>
+  </div>
+</div>
+
+<!-- CASH FLOW & TRÉSO -->
+<div class="gap"></div>
+<div class="slbl">5. Cash Burn & Trésorerie — Trajectoire complète 2026-2036</div>
+<div class="card">
+  <h3><span class="ic">🏦</span> Cash burn progressif · Trésorerie > 500 M€ à horizon 2036</h3>
+  <p>Le cash burn est actuellement faible. Il est augmenté progressivement dans le modèle pour intégrer les développements ASO (programme non encore valorisé dans ce document). Même avec cette hypothèse prudente, la trésorerie devient très significative dès que les redevances atteignent leur plateau.</p>
+  <div style="overflow-x:auto">
+  <table class="dt">
+    <tr><th></th><th>Init.</th><th>2026</th><th>2027</th><th>2028</th><th>2029</th><th>2030</th><th>2031</th><th style="background:rgba(129,140,248,.06)">2032</th><th>2033</th><th>2034</th><th>2035</th><th>2036</th></tr>
+    <tr><td>CA THX</td><td class="b">7,7</td><td class="b">21,2</td><td class="b">19,4</td><td class="b">5,1</td><td class="b">10,5</td><td class="b">36,1</td><td class="b">63,4</td><td class="b" style="background:rgba(129,140,248,.04)">74,9</td><td class="b">126,9</td><td class="b">97,2</td><td class="b">79,2</td><td class="b">79,2</td></tr>
+    <tr><td>dont Milestones</td><td class="p">—</td><td class="p">9,2</td><td class="p">19,0</td><td class="p">3,1</td><td class="p">4,6</td><td class="p">18,8</td><td class="p">27,6</td><td class="p" style="background:rgba(129,140,248,.04)">17,9</td><td class="p">52,7</td><td class="p">18,0</td><td class="p">0</td><td class="p">0</td></tr>
+    <tr><td>dont Redevances</td><td class="t">—</td><td class="t">0</td><td class="t">0,4</td><td class="t">2,0</td><td class="t">5,9</td><td class="t">17,3</td><td class="t">35,9</td><td class="t" style="background:rgba(129,140,248,.04)">57,0</td><td class="t">74,2</td><td class="t">79,2</td><td class="t">79,2</td><td class="t">79,2</td></tr>
+    <tr><td>Cash Burn</td><td class="r">2,0</td><td class="r">2,0</td><td class="r">2,0</td><td class="r">3,0</td><td class="r">4,0</td><td class="r">4,0</td><td class="r">4,0</td><td class="r" style="background:rgba(129,140,248,.04)">4,0</td><td class="r">4,0</td><td class="r">4,0</td><td class="r">4,0</td><td class="r">4,0</td></tr>
+    <tr><td>EBE</td><td class="g">—</td><td class="g">19,2</td><td class="g">17,4</td><td class="w">2,1</td><td class="g">6,5</td><td class="g">32,1</td><td class="g">59,4</td><td class="g" style="background:rgba(129,140,248,.04)">70,9</td><td class="g">122,9</td><td class="g">93,2</td><td class="g">75,2</td><td class="g">75,2</td></tr>
+    <tr style="background:rgba(52,211,153,.04)"><td><strong>Trésorerie</strong></td><td class="g">26,9</td><td class="g">44,3</td><td class="g">46,4</td><td class="g">53,0</td><td class="g">85,1</td><td class="g">144,5</td><td class="g">215,4</td><td class="g" style="background:rgba(52,211,153,.08);font-weight:800;font-size:14px">338,3</td><td class="g">431,6</td><td class="g">506,8</td><td class="g">582,0</td><td class="g">582,0</td></tr>
+  </table>
+  </div>
+  <p style="margin-top:10px;font-size:12.5px;color:#475569">2028 est l'année creuse des milestones (3,1 M€ seulement) — c'est l'entre-deux entre les deals TX01 déjà signés et les premières redevances Batten-1. La trésorerie reste positive et croissante grâce aux upfronts et aux premiers flux Exeltis. <strong style="color:var(--heading)">Pas de risque de dilution identifié dans ce scénario.</strong></p>
+</div>
+
+<!-- VALORISATION -->
+<div class="gap"></div>
+<div class="slbl">6. Valorisation — Valeur = 15× Redevances + Trésorerie</div>
+<div class="card">
+  <h3><span class="ic">⚖️</span> Multiple 15× conservateur pour flux orphan asset-light</h3>
+  <p>Le multiple 15× appliqué aux redevances annuelles encaissées s'apparente à un <strong>PER sur cash flow net</strong> — cohérent avec le cash burn faible (~4 M€/an). 12× serait plus conservateur. Les deux donnent des valorisations implicites très élevées dès 2030-2032.</p>
+  <div style="overflow-x:auto">
+  <table class="dt">
+    <tr><th>Valorisation implicite (M€)</th><th>2026</th><th>2027</th><th>2028</th><th>2029</th><th>2030</th><th>2031</th><th>2032</th><th>2033</th><th>2034</th><th>2035</th><th>2036</th></tr>
+    <tr><td>Redevances × 15</td><td>0</td><td class="t">6</td><td class="t">30</td><td class="t">89</td><td class="t">260</td><td class="t">539</td><td class="t">855</td><td class="t">1 113</td><td class="t">1 188</td><td class="t">1 188</td><td class="t">1 188</td></tr>
+    <tr><td>+ Trésorerie</td><td class="g">44</td><td class="g">46</td><td class="g">53</td><td class="g">85</td><td class="g">145</td><td class="g">215</td><td class="g">338</td><td class="g">432</td><td class="g">507</td><td class="g">582</td><td class="g">582</td></tr>
+    <tr style="background:rgba(129,140,248,.05)"><td><strong>Valo 15 (M€)</strong></td><td class="p">27</td><td class="p">50</td><td class="p">77</td><td class="p">142</td><td class="p">345</td><td class="p">682</td><td class="p" style="font-weight:800;font-size:14px">1 070</td><td class="p">1 451</td><td class="p">1 620</td><td class="p">1 695</td><td class="p">1 770</td></tr>
+  </table>
+  </div>
+  <p style="margin-top:10px">Cette valorisation <strong>ne price pas</strong> : le goodwill, les brevets, les projets ASO en cours, la valeur d'option d'une acquisition. Elle donne une <strong>idée d'un plancher de valeur de l'exécution récurrente</strong> pour TX01 et Batten-1 dans un scénario de succès.</p>
+</div>
+
+<!-- COURS THÉORIQUE -->
+<div class="gap"></div>
+<div class="slbl">7. Cours théoriques — Actualisation par WACC (13 796 556 actions)</div>
+<div class="card">
+  <h3><span class="ic">📊</span> Formule : Valo(aujourd'hui) = Valo(N) ÷ (1+WACC)^(N-2026)</h3>
+  <p>Si vous validez le scénario d'une année N, quel cours théorique devriez-vous accepter de payer aujourd'hui en fonction du WACC que vous exigez ?<br><strong>Exemple : scénario 2032 validé + WACC 20% exigé → cours théorique aujourd'hui = 26,0 €</strong></p>
+  <div style="overflow-x:auto">
+  <table class="dt">
+    <tr><th>WACC</th><th>2028</th><th>2029</th><th>2030</th><th>2031</th><th style="background:rgba(251,191,36,.06)">2032 ⭐</th><th>2033</th><th>2034</th><th>2035</th><th>2036</th></tr>
+    <tr><td style="color:var(--green)">5%</td><td class="g">5,1</td><td class="g">8,9</td><td class="g">20,6</td><td class="g">38,8</td><td class="g" style="background:rgba(52,211,153,.05)">57,9</td><td class="g">74,8</td><td class="g">79,5</td><td class="g">79,2</td><td class="g">78,8</td></tr>
+    <tr><td style="color:var(--teal)">10%</td><td class="t">4,6</td><td class="t">7,7</td><td class="t">17,1</td><td class="t">30,7</td><td class="t" style="background:rgba(45,212,191,.05)">43,8</td><td class="t">54,0</td><td class="t">54,8</td><td class="t">52,1</td><td class="t">49,5</td></tr>
+    <tr><td style="color:var(--blue)">15%</td><td class="b">4,2</td><td class="b">6,8</td><td class="b">14,3</td><td class="b">24,6</td><td class="b" style="background:rgba(56,189,248,.05)">33,5</td><td class="b">39,5</td><td class="b">38,4</td><td class="b">34,9</td><td class="b">31,7</td></tr>
+    <tr style="background:rgba(251,191,36,.04)"><td style="color:var(--warn);font-weight:800">20% ★</td><td class="w">3,9</td><td class="w">5,9</td><td class="w">12,1</td><td class="w">19,9</td><td class="w" style="background:rgba(251,191,36,.12);font-weight:900;font-size:15px">26,0 €</td><td class="w">29,4</td><td class="w">27,3</td><td class="w">23,8</td><td class="w">20,7</td></tr>
+    <tr><td>25%</td><td style="color:#6872a8">3,6</td><td style="color:#6872a8">5,3</td><td style="color:#6872a8">10,2</td><td style="color:#6872a8">16,2</td><td style="color:#6872a8;background:rgba(129,140,248,.03)">20,3</td><td style="color:#6872a8">22,1</td><td style="color:#6872a8">19,7</td><td style="color:#6872a8">16,5</td><td style="color:#6872a8">13,8</td></tr>
+    <tr><td>30%</td><td style="color:#4b5563">3,3</td><td style="color:#4b5563">4,7</td><td style="color:#4b5563">8,8</td><td style="color:#4b5563">13,3</td><td style="color:#4b5563">16,1</td><td style="color:#4b5563">16,8</td><td style="color:#4b5563">14,4</td><td style="color:#4b5563">11,6</td><td style="color:#4b5563">9,3</td></tr>
+    <tr><td>40%</td><td style="color:#374151">2,9</td><td style="color:#374151">3,7</td><td style="color:#374151">6,5</td><td style="color:#374151">9,2</td><td style="color:#374151">10,3</td><td style="color:#374151">10,0</td><td style="color:#374151">8,0</td><td style="color:#374151">5,9</td><td style="color:#374151">4,4</td></tr>
+    <tr><td>60%</td><td style="color:#1f2937">2,2</td><td style="color:#1f2937">2,5</td><td style="color:#1f2937">3,8</td><td style="color:#1f2937">4,7</td><td style="color:#1f2937">4,6</td><td style="color:#1f2937">3,9</td><td style="color:#1f2937">2,7</td><td style="color:#1f2937">1,8</td><td style="color:#1f2937">1,2</td></tr>
+    <tr><td>80%</td><td style="color:#111827">1,7</td><td style="color:#111827">1,8</td><td style="color:#111827">2,4</td><td style="color:#111827">2,6</td><td style="color:#111827">2,3</td><td style="color:#111827">1,7</td><td style="color:#111827">1,1</td><td style="color:#111827">0,6</td><td style="color:#111827">0,4</td></tr>
+  </table>
+  </div>
+  <p style="margin-top:10px;font-size:12.5px;color:#475569">Cours théoriques en € par action. Même avec un WACC de <strong style="color:var(--heading)">80%</strong> (prime de risque extrême), le cours théorique reste entre 1,7 € et 2,6 € — proche du cours actuel ~3,13 €. Le marché price donc une probabilité de succès très faible ou un WACC exorbitant. C'est l'asymétrie du dossier.</p>
+</div>
+
+<!-- STRESS TESTS -->
+<div class="gap"></div>
+<div class="slbl">8. Stress Tests — Robustesse du modèle sur 3 scénarios dégradés</div>
+<div class="card">
+  <h3><span class="ic">🔬</span> Base WACC 20% · Horizon 2032 · 13 796 556 actions</h3>
+  <table class="dt">
+    <tr><th>Scénario</th><th>Description</th><th>Cours théorique</th><th>vs P0 base</th><th>vs cours actuel</th></tr>
+    <tr><td style="color:var(--accent)">P0 — Base</td><td style="color:#6872a8">Business plan tel que décrit</td><td class="w" style="font-size:15px">26,0 €</td><td class="g">référence</td><td class="g">×8,3</td></tr>
+    <tr><td style="color:var(--warn)">P1 — Décalage 1 an</td><td style="color:#6872a8">Projet entier décalé de 12 mois</td><td class="b">16,2 €</td><td class="r">-38%</td><td class="g">×5,2</td></tr>
+    <tr><td style="color:var(--warn)">P2 — Sans Batten-1</td><td style="color:#6872a8">AMM Batten-1 non obtenue (TX01 seul)</td><td class="b">15,1 €</td><td class="r">-42%</td><td class="g">×4,8</td></tr>
+    <tr><td style="color:var(--green)">P3 — Prix +20%</td><td style="color:#6872a8">Pricing boosté de 20% sur tous les produits</td><td class="g">30,7 €</td><td class="g">+18%</td><td class="g">×9,8</td></tr>
+  </table>
+  <div style="background:rgba(52,211,153,.07);border:1px solid rgba(52,211,153,.25);border-radius:8px;padding:14px 16px;margin-top:14px">
+    <div style="font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);margin-bottom:8px">📌 Conclusion du stress test</div>
+    <p style="color:#a7f3d0;margin-bottom:6px;font-size:13.5px"><strong style="color:#d1fae5">L'asymétrie est structurelle, même dans les scénarios dégradés.</strong> P1 (décalage 1 an) et P2 (échec Batten-1 total) donnent tous les deux des cours théoriques de 15-16 € — soit un upside ×5 depuis ~3,13 €. Le scénario où le modèle "ne vaut rien" implique un WACC > 80%, c'est-à-dire une probabilité de succès implicite inférieure à quelques pourcents.</p>
+    <p style="color:#a7f3d0;margin:0;font-size:13.5px">Cependant l'impact de P1 et P2 reste <strong style="color:#d1fae5">significatif</strong> : perdre Batten-1 ou décaler d'un an, c'est perdre ~40% du cours théorique. Le risque clinique sur Batten-1 est donc un paramètre clé à surveiller.</p>
+  </div>
+</div>
+
+<!-- CONCLUSION -->
+<div class="gap"></div>
+<div class="slbl">9. Conclusion — Ce que ce modèle dit, et ce qu'il ne dit pas</div>
+<div class="verdict">
+  <div class="vt">💬 Synthèse personnelle du modèle Sudici</div>
+  <p><strong>Ce qu'il dit :</strong> si TX01 (Gaucher type 1 + Niemann-Pick type C) et Batten-1 (maladie de Batten juvénile CLN3) atteignent le marché avec une adoption cohérente pour des maladies rares orphelines, THX Pharma devient mécaniquement une société générant <strong>~80 M€/an de redevances récurrentes</strong> à partir de 2033-2034, avec une trésorerie accumulée >500 M€. À 15× les redevances + trésorerie, la valorisation implicite dépasse 1 Md€ dès 2032 — soit 13 796 556 actions × ~77 €/action.</p>
+  <p><strong>Ce qu'il ne dit pas :</strong> il ne donne pas de probabilité de succès clinique ou réglementaire. Il ne valorise pas les ASO (pipeline complémentaire, program non modélisé). Il ne garantit pas que le marché réévaluera la société à ces niveaux même si les flux sont au rendez-vous. Il ne prédit pas le cours de demain.</p>
+  <ul class="ul" style="margin:10px 0">
+    <li><span class="hl">13 796 556 actions</span> — flottant faible = levier en cas de re-rating</li>
+    <li class="neu"><span class="hlb">Biocodex finance 100% de la Phase 3 Batten-1</span> — pas de dilution pour le programme le plus capital-intensif</li>
+    <li><span class="hlt">Cash burn ~4 M€/an</span> à régime de croisière — société lean pendant toute la phase pré-revenus de masse</li>
+    <li class="risk"><span class="hlr">Risque clinique sur Batten-1</span> — représente ~42% de la valeur dans le scénario P0</li>
+    <li class="risk"><span class="hlr">Risque d'exécution commerciale</span> — taux de redevances réellement négociés peuvent différer des 13-18% modélisés</li>
+  </ul>
+  <div class="conclu">
+    📐 <strong>Modèle transparent, hypothèses discutables, calcul exact.</strong> <span style="color:var(--accent);font-weight:600">Le cours actuel (~3,13 €) implique une probabilité de succès implicite très faible ou un WACC exorbitant. C'est l'opportunité — et le risque. À chacun d'appliquer sa propre probabilité sur la réalisation du scénario clinique et réglementaire.</span>
+  </div>
+</div>
+
+<div style="margin-top:20px;padding:12px;background:var(--surface);border-radius:8px;font-size:11.5px;color:var(--muted);text-align:center;border:1px solid var(--border)">
+  Source : Note d'analyse personnelle "Sudici" publiée sur Boursorama fin février 2026 · Webinaire THX Pharma 17 février 2026 · Communiqués officiels THX Pharma · Document indépendant, non commandité · Pas un conseil en investissement · DYOR
+</div>
+
+</div>
+</body>
+</html>
